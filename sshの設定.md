@@ -11,5 +11,7 @@ $ ssh-keygen -t  rsa
 ```
 $ pbcopy < ~/.ssh/id_rsa.pub (Mac)
 $ clip < ~/.ssh/id_rsa.pub (Windows)
+（GitHubにて）Setting⇒SSH and GPG keys⇒New SSH⇒貼り付け
 ```
 
+これでとりあえずOK
