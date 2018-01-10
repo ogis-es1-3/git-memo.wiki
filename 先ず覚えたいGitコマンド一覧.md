@@ -66,38 +66,38 @@ super
 * いつやるか？　~~今でｓ~~pushする時でしょ！
 * どうやるか？　これも様々な方法論があるものの、次の通りでOK。
     1. 作業前のコミット履歴のままのブランチへ変更  
-```
-(develop)$ git checkout master　　←　masterでなくても良いが、ここで作業はしていない想定なので利用する
-```
+        ```
+        (develop)$ git checkout master　　←　masterでなくても良いが、ここで作業はしていない想定なので利用する
+        ```
     1. 組織リポジトリからpullする
-```
-(master)$ git pull super release20171031
-```
+        ```
+        (master)$ git pull super release20171031
+        ```
     1. 作業ブランチへ移動
-```
-(master)$ git checkout develop
-```
+        ```
+        (master)$ git checkout develop
+        ```
     1. 必要があれば変更分ソースを一時的に逃避
-```
-(develop)$ git stash
-```
+        ```
+        (develop)$ git stash
+        ```
     1. マージまたはリベース処理を行う
-```
-(develop)$ git rebase master develop
-or
-(develop)$ git merge master develop
-```
+        ```
+        (develop)$ git rebase master develop
+        or
+        (develop)$ git merge master develop
+        ```
         * ちなみに、ここまで全てをコマンド一つでやることもできる
-```
-(develop)$ git pull super release20171031
-or 
-(develop)$ git pull --rebase super release20171031
-```
+        ```
+        (develop)$ git pull super release20171031
+        or 
+        (develop)$ git pull --rebase super release20171031
+        ```
     1. 競合したら頑張る
     1. リモートへあげる
-```
-(develop)$ git push origin develop
-```
+        ```
+        (develop)$ git push origin develop
+        ```
 
 　  
 　  
